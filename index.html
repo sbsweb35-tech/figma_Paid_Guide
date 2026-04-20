@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma 학생 계정 인증 가이드</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-gray-50 py-12 px-4 sm:px-6 lg:px-8 font-sans">
+    <div class="max-w-3xl mx-auto space-y-8">
+        
+        <!-- Header -->
+        <div class="text-center space-y-2">
+            <h1 class="text-3xl font-extrabold text-gray-900 tracking-tight">Figma 학생 계정 인증 가이드</h1>
+            <p class="text-gray-500">아래 순서대로 따라하여 에듀케이션 권한을 인증받으세요.</p>
+        </div>
+
+        <!-- Banner Preview (Context) -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden">
+            <div class="px-6 py-4 border-b border-gray-100 bg-gray-50 flex items-center justify-between">
+                <span class="text-sm font-semibold text-gray-600">찾아야 할 배너 화면 (참고)</span>
+            </div>
+            
+            <!-- Recreated Yellow Banner -->
+            <div class="w-full bg-[#FFD33D] py-3 px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+                <div class="flex items-start gap-4">
+                    <div class="bg-[#FFF4CE] p-2 rounded-full shrink-0 mt-1 sm:mt-0">
+                        <i data-lucide="alert-triangle" class="w-6 h-6 text-[#B47B00] fill-[#FFD33D]"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-semibold text-[#333333] text-base">Verify your Education status to keep collaborating</h3>
+                        <p class="text-[#333333] text-sm mt-0.5">Education team members need to verify their Education status to keep collaborating together.</p>
+                    </div>
+                </div>
+                <button class="shrink-0 bg-[#222222] hover:bg-black text-white px-4 py-2 rounded-md text-sm font-medium transition-colors">
+                    Verify status
+                </button>
+            </div>
+        </div>
+
+        <!-- Steps Timeline -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 sm:p-8">
+            <div class="relative border-l-2 border-gray-100 ml-4 md:ml-6 space-y-10">
+                
+                <!-- Step 1 (새로 추가) -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="clipboard-list" class="w-5 h-5 text-teal-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 1</span>
+                            <h3 class="text-lg font-bold text-gray-900">재원증명서 요청 (멘토 요청)</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            담당 멘토님에게 피그마 학생 계정 인증을 위한 재원증명서를 먼저 요청하여 발급받습니다.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="mouse-pointer-click" class="w-5 h-5 text-blue-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 2</span>
+                            <h3 class="text-lg font-bold text-gray-900">'Verify status' 버튼 클릭</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            Figma 화면 상단에 나타난 노란색 배너에서 우측의 검은색 'Verify status' 버튼을 클릭합니다.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="graduation-cap" class="w-5 h-5 text-purple-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 3</span>
+                            <h3 class="text-lg font-bold text-gray-900">학생 신분 선택</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            <p>신분 선택 화면에서 <span class="font-bold text-gray-900">Higher Ed (고등 교육)</span>을 선택합니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="monitor" class="w-5 h-5 text-pink-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 4</span>
+                            <h3 class="text-lg font-bold text-gray-900">전공 분야 선택</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            <p>전공 분야 목록에서 <span class="font-bold text-gray-900">UX/UI or Interaction Design</span> (UX/UI 또는 인터랙션 디자인)을 선택합니다.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="calendar" class="w-5 h-5 text-orange-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 5</span>
+                            <h3 class="text-lg font-bold text-gray-900">예상 졸업일 작성</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            <p>예상 졸업일 항목에는 <span class="font-bold text-red-600 bg-red-50 px-1 rounded">발급받은 재원 증명서의 날짜</span>를 기준으로 작성해주세요.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="map-pin" class="w-5 h-5 text-green-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 6</span>
+                            <h3 class="text-lg font-bold text-gray-900">국가 및 학교 정보 입력</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            <div class="space-y-3 mt-2">
+                                <div class="bg-gray-50 p-3 rounded-md border border-gray-100 text-sm">
+                                    <div class="mb-2">
+                                        <span class="text-gray-500 w-16 inline-block">Country:</span> 
+                                        <span class="font-semibold text-gray-900">South Korea</span>
+                                    </div>
+                                    <div class="mb-2 flex items-center flex-wrap gap-y-2">
+                                        <span class="text-gray-500 w-16 inline-block">School:</span> 
+                                        <span class="font-semibold text-gray-900">sbs아카데미컴퓨터아트학원(서울 특별시)</span>
+                                        <button id="copyBtn" onclick="copySchoolName()" class="ml-2 inline-flex items-center gap-1 px-2 py-1 text-xs font-medium text-blue-600 bg-blue-50 rounded hover:bg-blue-100 transition-colors">
+                                            <i data-lucide="copy" class="w-[14px] h-[14px]"></i>
+                                            <span>복사</span>
+                                        </button>
+                                    </div>
+                                    <div class="flex items-center">
+                                        <span class="text-gray-500 w-16 inline-block">Account:</span> 
+                                        <span class="text-gray-700">현재 사용 중인 Figma 계정 이메일 작성</span>
+                                    </div>
+                                </div>
+                                <p class="text-xs text-gray-500">※ 학교 이름은 오타가 나지 않도록 위 복사 버튼을 눌러 붙여넣기 해주세요.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 7 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="file-text" class="w-5 h-5 text-indigo-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 7</span>
+                            <h3 class="text-lg font-bold text-gray-900">증빙 서류 등록 (필수)</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            발급받으신 재원증명서(필수)를 업로드합니다.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 8 -->
+                <div class="relative pl-8 md:pl-10">
+                    <div class="absolute -left-[17px] top-0 bg-white border-4 border-white rounded-full">
+                        <div class="w-8 h-8 rounded-full bg-gray-50 border border-gray-100 flex items-center justify-center shadow-sm">
+                            <i data-lucide="mail" class="w-5 h-5 text-yellow-500"></i>
+                        </div>
+                    </div>
+                    <div class="bg-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-sm font-bold text-gray-400">Step 8</span>
+                            <h3 class="text-lg font-bold text-gray-900">메일 확인 및 인증 완료</h3>
+                        </div>
+                        <div class="text-gray-600 leading-relaxed">
+                            제출이 완료되면 입력한 계정의 이메일함을 확인해주세요. Figma에서 보낸 인증 완료 메일을 확인하면 모든 절차가 끝납니다.
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Footer info -->
+        <div class="text-center text-sm text-gray-400 pb-8">
+            <p>도움이 필요하신 경우 강사님이나 담당 멘토에게 문의해 주세요.</p>
+        </div>
+
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Copy Functionality
+        function copySchoolName() {
+            const textToCopy = "sbs아카데미컴퓨터아트학원(서울 특별시)";
+            const btn = document.getElementById('copyBtn');
+            
+            const successHTML = `<i data-lucide="check-circle-2" class="w-[14px] h-[14px] text-green-600"></i><span>복사됨!</span>`;
+            const defaultHTML = `<i data-lucide="copy" class="w-[14px] h-[14px]"></i><span>복사</span>`;
+
+            const handleSuccess = () => {
+                btn.innerHTML = successHTML;
+                lucide.createIcons(); // Re-render icon
+                setTimeout(() => {
+                    btn.innerHTML = defaultHTML;
+                    lucide.createIcons(); // Re-render icon back to default
+                }, 2000);
+            };
+
+            // Modern clipboard API
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(textToCopy).then(handleSuccess).catch(console.error);
+            } else {
+                // Fallback for older browsers
+                const textArea = document.createElement("textarea");
+                textArea.value = textToCopy;
+                textArea.style.position = "absolute";
+                textArea.style.left = "-999999px";
+                document.body.prepend(textArea);
+                textArea.select();
+                try {
+                    document.execCommand('copy');
+                    handleSuccess();
+                } catch (error) {
+                    console.error("복사 실패", error);
+                } finally {
+                    textArea.remove();
+                }
+            }
+        }
+    </script>
+</body>
+</html>
